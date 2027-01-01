@@ -33,6 +33,8 @@ Merged fixes in widely used developer tools:
   - Python: support for type parameters and the `type` statement from Python 3.12 ([#4808](https://github.com/highlightjs/highlight.js/pull/4808))
 - **[Black](https://github.com/psf/black)**, Python code formatter
   - Lines that end with a comment no longer get split in the wrong place, in preview mode ([#5976](https://github.com/psf/black/pull/5976))
+- **[Blood Browser](https://github.com/context-dot-dev/blood-browser)**, headless browser written in Blood
+  - Check marks and labels in comparison tables keep their meaning in Markdown output ([#1099](https://github.com/context-dot-dev/blood-browser/pull/1099))
 
 ## Tech stack
 
